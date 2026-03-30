@@ -17,4 +17,4 @@ Mein Spiel ist anders, weil es die Ideen von Endless Runnern mit einem starken F
 
 Die Zielgruppe sind Jugendliche und junge Erwachsene zwischen 12 und 25 Jahren. Diese Gruppe hört viel Musik und spielt häufig Videospiele, weshalb die Kombination gut passt. Das Spiel ist für Jungs und Mädchen geeignet, da es keine geschlechterspezifischen Inhalte hat. Besonders Spieler mit schnellen Reaktionen und einem guten Rhythmusgefühl werden angesprochen.
 
-Die Entwicklung würde etwa 1 bis 3 Monate dauern. In dieser Zeit wird zuerst ein Prototyp erstellt, danach das Rhythmus-System entwickelt. Anschließend werden Design, Musik und Effekte integriert. Am Ende wird das Spiel getestet und verbessert, damit es flüssig funktioniert und fair bleibt.
+Die Entwicklung würde etwa 1 bis 3 Monate dauern. In dieser Zeit wird zuerst ein Prototyp erstellt, danach das Rhythmus-System entwickelt. Anschließend werden Design, Musik und Effekte integriert. Am Ende wird das Spiel getestet und verbessert, damit es flüssig funktioniert und fair bleibt..
